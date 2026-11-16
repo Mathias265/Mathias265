@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Mathias+Okafor+%F0%9F%91%8B;Frontend+Developer;Vue.js+%7C+Nuxt.js+%7C+React;Building+Digital+Experiences" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Mathias+Okafor+%F0%9F%91%8B;Fullstack+Developer;Vue.js+%7C+Nuxt.js+%7C+React;Building+Digital+Experiences" alt="Typing SVG" />
 
 <h3>Software Developer | Vue.js | React.js | Nuxt.js  </h3>
 
