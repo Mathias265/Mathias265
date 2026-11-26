@@ -71,6 +71,12 @@ A web-based inventory and sales management application.
 [View Project](https://github.com/Mathias265/stock-pro)
 
 <!-- Add more public projects here -->
+### 🏪 Wahala-radar
+A web-based inventory and sales management application.
+
+**Technologies:**  Vue.js, Tailwind CSS, Supabase.
+
+[View Project](https://github.com/Mathias265/wahala-radar)
 
 ---
 
