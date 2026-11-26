@@ -72,7 +72,7 @@ A web-based inventory and sales management application.
 
 <!-- Add more public projects here -->
 ### 🏪 Wahala-radar
-A web-based inventory and sales management application.
+Community radar for your area: live reports on light, fuel, network, traffic and market prices.
 
 **Technologies:**  Vue.js, Tailwind CSS, Supabase.
 
